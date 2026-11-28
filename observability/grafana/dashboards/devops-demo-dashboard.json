@@ -11,7 +11,7 @@
   "panels": [
     {
       "type": "stat",
-      "title": "SLO: Availability (99.95% target)",
+      "title": "SLO: Availability (EDITED IN UI)",
       "gridPos": { "x": 0, "y": 0, "w": 8, "h": 6 },
       "targets": [
         {
